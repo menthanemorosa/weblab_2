@@ -10,6 +10,11 @@ function Experience() {
           <li>Розробка компонентів резюме на React (Vite).</li>
           <li>Робота з системою контролю версій Git та сервісом GitHub.</li>
         </ul>
+        <ul>
+            <li>Місце роботи: OOO"тмив"</li>
+
+
+        </ul>
       </div>
     </section>
   );
