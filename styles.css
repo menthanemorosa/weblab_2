@@ -1,0 +1,166 @@
+/* ==========================================================================
+   1. БЛОКОВА МОДЕЛЬ (BOX MODEL)
+   ========================================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* Явне керування блоковою моделлю */
+    margin: 10px;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f8fafc;
+    color: #334155;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   2. СЕЛЕКТОРИ ТЕГІВ ТА ID
+   ========================================================================== */
+#main-header {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 32px 16px;
+    border-bottom: 4px solid #38bdf8;
+}
+
+#main-footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 16px;
+    margin-top: auto;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 6px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    color: #0f172a;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 6px;
+}
+
+/* ==========================================================================
+   3. МАКЕТ СТОРІНКИ (FLEXBOX) ТА КЛАСИ
+   ========================================================================== */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subtitle {
+    color: #38bdf8;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.contact-info {
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+.skills-list {
+    list-style: none;
+    margin-top: 10px;
+}
+
+/* ==========================================================================
+   4. СЕЛЕКТОРИ АТРИБУТІВ ТА ПСЕВДОКЛАСИ
+   ========================================================================== */
+a[target="_blank"] {
+    font-weight: 600;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px 12px;
+    margin: 8px 0 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[data-status="active"] {
+    background-color: #f0fdf4;
+}
+
+/* Псевдоклас 1: :hover */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.contact-link {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+    color: #7dd3fc;
+}
+
+/* Псевдоклас 2: :focus */
+input[type="text"]:focus {
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.2);
+}
+
+/* Псевдоклас 3: :nth-child */
+.skills-list li:nth-child(odd) {
+    background-color: #f1f5f9;
+    padding: 6px 10px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+
+.skills-list li:nth-child(even) {
+    padding: 6px 10px;
+    margin-bottom: 4px;
+}
+
+/* ==========================================================================
+   5. МЕДІАЗАПИТ (MEDIA QUERY)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 16px auto;
+    }
+
+    #main-header {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+    }
+}

@@ -5,8 +5,8 @@ function Education() {
         🎓 Education
       </h2>
       <div>
-        <h3 className="text-lg font-bold text-slate-900">Polytechnic Student</h3>
-        <p className="text-sm text-sky-600 font-medium mt-1">Specialization: Information Security</p>
+        <h3 className="text-lg font-bold text-slate-900">Lviv National Polytechnic University</h3>
+        <p className="text-sm text-sky-600 font-medium mt-1">Specialization: Cybersecurity(2025-2029)</p>
       </div>
     </section>
   );

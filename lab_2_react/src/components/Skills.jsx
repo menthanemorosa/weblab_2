@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 function Skills() {
   const [searchTerm, setSearchTerm] = useState('');
-  const skillsList = ["HTML5 / CSS3", "JavaScript", "Git / GitHub", "Cybersecurity Basics"];
+  const skillsList = ["HTML5 / CSS3", "JavaScript", "Git / GitHub", "Cybersecurity Basics", "Microsoft Services", "Machine Learning", "SQL", "Photoshop", "Adobe Premier"];
 
   const filteredSkills = skillsList.filter(skill =>
     skill.toLowerCase().includes(searchTerm.toLowerCase())
